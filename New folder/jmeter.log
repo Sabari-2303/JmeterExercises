@@ -1,0 +1,59 @@
+2025-12-03 08:37:53,581 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-12-03 08:37:53,604 INFO o.a.j.JMeter: Loading user properties from: C:\apache-jmeter-5.6.3\bin\user.properties
+2025-12-03 08:37:53,605 INFO o.a.j.JMeter: Loading system properties from: C:\apache-jmeter-5.6.3\bin\system.properties
+2025-12-03 08:37:53,612 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-03 08:37:53,612 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-03 08:37:53,612 INFO o.a.j.JMeter: java.version=25
+2025-12-03 08:37:53,612 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-12-03 08:37:53,612 INFO o.a.j.JMeter: os.name=Windows 10
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: os.arch=amd64
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: os.version=10.0
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-12-03 08:37:53,613 INFO o.a.j.JMeter: Available Processors =4
+2025-12-03 08:37:53,629 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-12-03 08:37:53,630 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-12-03 08:37:53,630 INFO o.a.j.JMeter: JMeterHome=C:\apache-jmeter-5.6.3
+2025-12-03 08:37:53,630 INFO o.a.j.JMeter: user.dir  =C:\apache-jmeter-5.6.3\bin\jmeter exercises
+2025-12-03 08:37:53,630 INFO o.a.j.JMeter: PWD       =C:\apache-jmeter-5.6.3\bin\jmeter exercises
+2025-12-03 08:37:53,633 INFO o.a.j.JMeter: IP: 172.19.35.44 Name: 97695a8f5bfc509 FullName: 172.19.35.44
+2025-12-03 08:37:53,647 INFO o.a.j.s.FileServer: Default base='C:\apache-jmeter-5.6.3\bin\jmeter exercises'
+2025-12-03 08:37:53,647 INFO o.a.j.s.FileServer: Set new base='C:\apache-jmeter-5.6.3\bin'
+2025-12-03 08:37:53,983 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-03 08:37:54,011 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-03 08:37:54,015 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-03 08:37:54,018 INFO o.a.j.s.SaveService: Loading file: C:\apache-jmeter-5.6.3\bin\htmlreport.jmx
+2025-12-03 08:37:54,081 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-03 08:37:54,081 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-03 08:37:54,081 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-03 08:37:54,081 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-03 08:37:54,081 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-12-03 08:37:54,082 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-03 08:37:54,090 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-12-03 08:37:54,123 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-12-03 08:37:54,124 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-03 08:37:54,124 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-03 08:37:54,128 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-12-03 08:37:54,129 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-12-03 08:37:54,207 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-webdriver-4.13.0.2.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-03 08:37:54,223 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-perfmon-2.1.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-03 08:37:54,233 INFO o.a.j.r.ClassFinder: Will scan jar C:\apache-jmeter-5.6.3\lib\ext\jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2025-12-03 08:37:54,379 INFO o.a.j.JMeter: Running test (1764731274379)
+2025-12-03 08:37:54,407 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2025-12-03 08:37:54,407 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2025-12-03 08:37:54,407 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-03 08:37:54,408 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-12-03 08:37:54,412 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-12-03 08:37:54,412 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-12-03 08:37:54,415 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2025-12-03 08:37:54,431 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = 97695a8f5bfc509
+2025-12-03 08:37:54,438 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-12-03 08:37:54,439 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-12-03 08:37:54,439 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-12-03 08:37:54,439 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-12-03 08:37:54,439 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-12-03 08:37:54,929 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2025-12-03 08:37:54,930 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2025-12-03 08:37:54,930 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-12-03 08:37:54,935 INFO o.a.j.r.Summariser: summary =      1 in 00:00:01 =    1.8/s Avg:   412 Min:   412 Max:   412 Err:     1 (100.00%)
